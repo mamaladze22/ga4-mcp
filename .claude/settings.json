@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "analytics-mcp": {
+      "command": "/usr/local/py-utils/bin/analytics-mcp",
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "/home/codespace/.config/gcloud/application_default_credentials.json",
+        "GOOGLE_PROJECT_ID": "ga4-mcp-test-2"
+      }
+    }
+  }
+}

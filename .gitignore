@@ -1,0 +1,15 @@
+# OAuth client secrets
+client_secret_*.json
+
+# Service account keys
+*-sa-key.json
+*.json.key
+
+# Google Cloud SDK (large binary, environment-specific)
+google-cloud-sdk/
+google-cloud-cli-*.tar.gz
+
+# Credentials
+credentials.json
+token.json
+application_default_credentials.json
